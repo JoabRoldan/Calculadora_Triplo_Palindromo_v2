@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 800px;
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.titulo {
+  text-align: center;
+  color: #38bdf8;
+}
+
+.calc-box label {
+  display: block;
+  margin-top: 1rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  margin-top: 0.3rem;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn.verde {
+  background: #10b981;
+  color: white;
+}
+
+.btn.rojo {
+  background: #ef4444;
+  color: white;
+}
+
+.historial {
+  margin-top: 1.5rem;
+  background: #334155;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.historial h2 {
+  margin-top: 0;
+}
+
+.hist-item {
+  border-bottom: 1px solid #475569;
+  padding: 0.5rem 0;
+}
+
+.fecha {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
